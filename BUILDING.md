@@ -30,7 +30,7 @@ Compact Distributed Architecture Framework (CDAF)
 This document describes how to build the six CDAF language bindings (C++, C#, Java, Python,
 Ruby and MATLAB) against **ZeroC Ice 3.8.x** on Linux, macOS and Windows (Ruby: Linux and macOS;
 MATLAB: tested on Linux only). For an overview of the
-framework itself, see [CDAF_README.md](CDAF_README.md).
+framework itself, see [README.md](README.md).
 
 ## Contents
 
